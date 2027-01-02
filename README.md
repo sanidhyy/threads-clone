@@ -193,7 +193,7 @@ Useful resources and libraries that are used in My Portfolio
 - [autoprefixer](https://www.npmjs.com/package/autoprefixer): 10.4.24
 - [class-variance-authority](https://www.npmjs.com/package/class-variance-authority): ^0.7.1
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
-- [encoding](https://www.npmjs.com/package/encoding): ^0.1.13
+- [encoding](https://www.npmjs.com/package/encoding): ^0.1.14
 - [eslint](https://www.npmjs.com/package/eslint): ^9.39.5
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.4.6
 - [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier): ^10.1.8
