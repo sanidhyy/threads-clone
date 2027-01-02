@@ -196,7 +196,7 @@ Useful resources and libraries that are used in My Portfolio
 - [encoding](https://www.npmjs.com/package/encoding): ^0.1.14
 - [eslint](https://www.npmjs.com/package/eslint): ^9.39.5
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.4.6
-- [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier): ^10.1.8
+- [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier): ^10.2.0
 - [eslint-plugin-tailwindcss](https://www.npmjs.com/package/eslint-plugin-tailwindcss): ^3.13.0
 - [lucide-react](https://www.npmjs.com/package/lucide-react): ^0.574.0
 - [micro](https://www.npmjs.com/package/micro): ^10.0.1
@@ -206,7 +206,7 @@ Useful resources and libraries that are used in My Portfolio
 - [prettier](https://www.npmjs.com/package/prettier): ^3.8.1
 - [react](https://www.npmjs.com/package/react): 19.2.4
 - [react-dom](https://www.npmjs.com/package/react-dom): 19.2.4
-- [react-hook-form](https://www.npmjs.com/package/react-hook-form): ^7.71.1
+- [react-hook-form](https://www.npmjs.com/package/react-hook-form): ^7.94.0
 - [svix](https://www.npmjs.com/package/svix): ^1.85.0
 - [tailwind-merge](https://www.npmjs.com/package/tailwind-merge): ^1.13.2
 - [tailwindcss](https://www.npmjs.com/package/tailwindcss): 3.3.3
